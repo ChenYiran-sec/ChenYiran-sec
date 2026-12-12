@@ -1,0 +1,174 @@
+name: Monochrome Pixel Metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate Isometric Calendar (Light)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-isocalendar-light.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          output_action: commit
+          committer_message: "chore(metrics): update monochrome metrics SVGs"
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: ""
+          config_display: large
+          config_timezone: Asia/Shanghai
+          config_padding: "0, 8%"
+          config_twemoji: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          extras_css: |
+            :root, svg {
+              --color-text-primary: #09090b;
+              --color-text-secondary: #52525b;
+              --color-text-tertiary: #71717a;
+              --color-calendar-graph-day-bg: #f4f4f5;
+              --color-calendar-graph-day-L1-bg: #d4d4d8;
+              --color-calendar-graph-day-L2-bg: #a1a1aa;
+              --color-calendar-graph-day-L3-bg: #52525b;
+              --color-calendar-graph-day-L4-bg: #09090b;
+            }
+            svg {
+              filter: grayscale(100%) contrast(1.15);
+            }
+            h2, h3, .title {
+              color: #09090b !important;
+            }
+            svg.octicon {
+              fill: #09090b !important;
+            }
+
+      - name: Generate Isometric Calendar (Dark)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-isocalendar-dark.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          output_action: commit
+          committer_message: "chore(metrics): update monochrome metrics SVGs"
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: ""
+          config_display: large
+          config_timezone: Asia/Shanghai
+          config_padding: "0, 8%"
+          config_twemoji: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          extras_css: |
+            :root, svg {
+              --color-text-primary: #fafafa;
+              --color-text-secondary: #a1a1aa;
+              --color-text-tertiary: #71717a;
+              --color-calendar-graph-day-bg: #18181b;
+              --color-calendar-graph-day-L1-bg: #3f3f46;
+              --color-calendar-graph-day-L2-bg: #71717a;
+              --color-calendar-graph-day-L3-bg: #a1a1aa;
+              --color-calendar-graph-day-L4-bg: #fafafa;
+            }
+            svg {
+              color: #e4e4e7;
+              filter: grayscale(100%) brightness(1.15) contrast(1.15);
+            }
+            h2, h3, .title {
+              color: #fafafa !important;
+            }
+            .field, .chart-bars, text, tspan {
+              color: #e4e4e7 !important;
+            }
+            svg.octicon {
+              fill: #e4e4e7 !important;
+            }
+
+      - name: Generate Stats & Habits Dashboard (Light)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-stats-light.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          output_action: commit
+          committer_message: "chore(metrics): update monochrome metrics SVGs"
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community, repositories
+          config_display: columns
+          config_timezone: Asia/Shanghai
+          config_padding: "0, 8%"
+          config_twemoji: yes
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_other: yes
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_charts: yes
+          plugin_habits_trim: yes
+          extras_css: |
+            :root, svg {
+              --color-text-primary: #09090b;
+              --color-text-secondary: #52525b;
+              --color-text-tertiary: #71717a;
+            }
+            svg {
+              filter: grayscale(100%) contrast(1.15);
+            }
+            h2, h3, .title {
+              color: #09090b !important;
+            }
+            svg.octicon {
+              fill: #09090b !important;
+            }
+
+      - name: Generate Stats & Habits Dashboard (Dark)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-stats-dark.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          output_action: commit
+          committer_message: "chore(metrics): update monochrome metrics SVGs"
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community, repositories
+          config_display: columns
+          config_timezone: Asia/Shanghai
+          config_padding: "0, 8%"
+          config_twemoji: yes
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_other: yes
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_charts: yes
+          plugin_habits_trim: yes
+          extras_css: |
+            :root, svg {
+              --color-text-primary: #fafafa;
+              --color-text-secondary: #a1a1aa;
+              --color-text-tertiary: #71717a;
+            }
+            svg {
+              color: #e4e4e7;
+              filter: grayscale(100%) brightness(1.15) contrast(1.15);
+            }
+            h2, h3, .title {
+              color: #fafafa !important;
+            }
+            .field, .chart-bars, text, tspan {
+              color: #e4e4e7 !important;
+            }
+            svg.octicon {
+              fill: #e4e4e7 !important;
+            }
