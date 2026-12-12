@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 200" width="860" height="200" role="img" aria-label="GitHub metrics dashboard preview dark">
+  <rect width="860" height="200" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <g shape-rendering="crispEdges">
+    <rect x="20" y="18" width="8" height="8" fill="#fafafa"/>
+    <rect x="30" y="18" width="8" height="8" fill="#52525b"/>
+    <text x="48" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#fafafa">GITHUB METRICS DASHBOARD</text>
+    <text x="840" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#71717a">PREVIEW · languages + habits</text>
+
+    <!-- Left Column: Languages -->
+    <text x="24" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e4e4e7">MOST USED LANGUAGES</text>
+    <rect x="24" y="68" width="180" height="10" fill="#fafafa"/>
+    <rect x="206" y="68" width="100" height="10" fill="#a1a1aa"/>
+    <rect x="308" y="68" width="66" height="10" fill="#71717a"/>
+    <rect x="376" y="68" width="32" height="10" fill="#3f3f46"/>
+
+    <rect x="24" y="92" width="8" height="8" fill="#fafafa"/>
+    <text x="38" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">C / C++</text>
+    <rect x="216" y="92" width="8" height="8" fill="#a1a1aa"/>
+    <text x="230" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Python</text>
+
+    <rect x="24" y="116" width="8" height="8" fill="#71717a"/>
+    <text x="38" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Assembly / Shell</text>
+    <rect x="216" y="116" width="8" height="8" fill="#3f3f46"/>
+    <text x="230" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">Other</text>
+
+    <!-- Center Divider -->
+    <rect x="430" y="48" width="2" height="106" fill="#27272a"/>
+
+    <!-- Right Column: Coding Habits -->
+    <text x="454" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e4e4e7">CODING HABITS</text>
+    <rect x="454" y="114" width="16" height="16" fill="#27272a"/>
+    <rect x="478" y="102" width="16" height="28" fill="#52525b"/>
+    <rect x="502" y="90" width="16" height="40" fill="#a1a1aa"/>
+    <rect x="526" y="84" width="16" height="46" fill="#d4d4d8"/>
+    <rect x="550" y="96" width="16" height="34" fill="#71717a"/>
+    <rect x="574" y="80" width="16" height="50" fill="#fafafa"/>
+    <rect x="598" y="74" width="16" height="56" fill="#fafafa"/>
+    <rect x="622" y="92" width="16" height="38" fill="#a1a1aa"/>
+    <rect x="646" y="108" width="16" height="22" fill="#52525b"/>
+    <rect x="670" y="116" width="16" height="14" fill="#27272a"/>
+  </g>
+  <text x="430" y="178" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#71717a">Run .github/workflows/metrics.yml on GitHub Actions to sync your live stats &amp; coding habits</text>
+</svg>
