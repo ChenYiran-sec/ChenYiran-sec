@@ -67,17 +67,9 @@
 
 ## ■ Featured Projects · 项目展示
 
-> **▪ Status: In Progress / 持续构建中**
->
-> Currently focused on foundational systems experiments, security research, and engineering practice. Selected open-source projects will be showcased here as soon as they reach release quality.
-> 当前阶段专注于底层机制实验、安全研究与工程能力积累，待项目成品完善后将在此处正式展示。
-
-<!--
-项目完成后可取消此处注释，按需增删行：
 | Project / 项目 | Focus / 方向 | Stack / 技术栈 | Status / 状态 |
 | :--- | :--- | :--- | :--- |
-| **[project-name](https://github.com/YOUR_USERNAME/project-name)** | Short English & Chinese summary / 简短中英说明 | `C` · `WinAPI` | `Active` |
--->
+| **[WinPEAudit](https://github.com/ChenYiran-sec/WinPEAudit)** | Read-only Windows x64 PE static analyzer, cross-process `PEB->Ldr` / `VirtualQueryEx` memory forensics & IAT/Inline Hook integrity auditor / Windows x64 PE 静态分析、跨进程内存三层漏斗取证与 IAT/Inline Hook 完整性只读审计工具 | `C++17` · `Win32 API` · `CMake` | `v1.0.0` |
 
 <div align="center">
   <picture>
